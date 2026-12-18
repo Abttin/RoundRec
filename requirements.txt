@@ -1,0 +1,9 @@
+customtkinter
+pillow
+mss
+numpy
+opencv-python
+pynput
+imageio-ffmpeg
+requests
+sounddevice
