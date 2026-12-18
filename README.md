@@ -3,7 +3,7 @@
 <img src="icon.png" width="120" alt="RoundRec icon" />
 
 # RoundRec
-
+![RoundRec screenshot](docs/screenshot.png)
 **Record your screen as a Telegram round video message.**
 A square camera follows your cursor, exports a 640×640 clip, and can send it straight to your Telegram chat.
 
