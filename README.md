@@ -32,7 +32,7 @@ Grab `RoundRec.exe` from the [Releases](../../releases) page and run it. Windows
 Requires Windows and Python 3.10+.
 
 ```bash
-git clone https://github.com/<your-username>/RoundRec.git
+git clone https://github.com/<Abttin>/RoundRec.git
 cd RoundRec
 pip install -r requirements.txt
 ```
